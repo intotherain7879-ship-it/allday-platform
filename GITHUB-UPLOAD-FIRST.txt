@@ -1,0 +1,9 @@
+ALLDAY Platform v1.0 GitHub 업로드
+
+1. 이 ZIP을 압축 해제합니다.
+2. ALLDAY-Platform-v1.0-GitHub 폴더 안으로 들어갑니다.
+3. 안에 보이는 파일과 폴더를 전부 선택합니다.
+4. 현재 열어둔 GitHub Upload files 큰 박스로 끌어놓습니다.
+5. 업로드 완료 후 Commit changes를 누릅니다.
+
+주의: 바깥쪽 폴더 하나만 올리거나 ZIP 파일 자체를 올리지 않습니다.

@@ -1,0 +1,14 @@
+{
+  "name": "ALLDAY Platform",
+  "short_name": "ALLDAY",
+  "description": "이삿짐센터 상담·견적·계약·일정·마케팅 통합 운영 플랫폼",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0f172a",
+  "icons": [
+    { "src": "/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
