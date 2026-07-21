@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react'
 import {
   LayoutDashboard, AudioLines, Phone, FileText, Handshake, CalendarDays, Bot,
-  Megaphone, Users, Workflow, WalletCards, Truck, UserRoundCog, Star,
+  Users, Workflow, WalletCards, Truck, UserRoundCog, Star,
   MessageSquareText, Receipt, BarChart3, Settings, LogOut, Menu, X, Cloud,
   RefreshCw, Search, Bell, Plus, MoreHorizontal, ChevronRight
 } from 'lucide-react'
